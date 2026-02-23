@@ -1,0 +1,15 @@
+__ci_last_regenerate|i:1770187259;_ci_previous_url|s:38:"http://localhost:8080/index.php/modul/";error|s:446:"<!-- DEBUG-VIEW START 1 SYSTEMPATH\Validation\Views\list.php -->
+	<div class="errors" role="alert">
+		<ul>
+					<li>Nama wajib diisi</li>
+					<li>Tempat Lahir wajib diisi</li>
+					<li>Tanggal Lahir wajib diisi</li>
+					<li>Alamat wajib diisi</li>
+					<li>No HP wajib diisi</li>
+					<li>Jenis Kelamin wajib diisi</li>
+					<li>Pendidikan wajib diisi</li>
+				</ul>
+	</div>
+
+<!-- DEBUG-VIEW ENDED 1 SYSTEMPATH\Validation\Views\list.php -->
+";__ci_vars|a:3:{s:5:"error";s:3:"old";s:13:"_ci_old_input";s:3:"old";s:21:"_ci_validation_errors";s:3:"old";}_ci_old_input|a:2:{s:3:"get";a:0:{}s:4:"post";a:7:{s:4:"nama";s:22:"Navyantira Lutfia Vega";s:11:"tempatLahir";s:7:"Jakarta";s:12:"tanggalLahir";s:10:"2006-07-07";s:6:"alamat";s:21:"Jln. Hj Ibrahim No 25";s:4:"noHp";s:12:"088211040714";s:12:"jenisKelamin";s:6:"Wanita";s:10:"pendidikan";s:0:"";}}_ci_validation_errors|a:7:{s:4:"Nama";s:16:"Nama wajib diisi";s:12:"Tempat Lahir";s:24:"Tempat Lahir wajib diisi";s:13:"Tanggal Lahir";s:25:"Tanggal Lahir wajib diisi";s:6:"Alamat";s:18:"Alamat wajib diisi";s:5:"No HP";s:17:"No HP wajib diisi";s:13:"Jenis Kelamin";s:25:"Jenis Kelamin wajib diisi";s:10:"Pendidikan";s:22:"Pendidikan wajib diisi";}
